@@ -32,9 +32,7 @@
             ),
 
             e("p", { style: { marginTop: 18, marginBottom: 0, fontSize: 13.5 } },
-              "Cần hỗ trợ gấp? Gọi ",
-              e("a", { href: "tel:" + VJ.shop.CONTACT.hotline.replace(/\s/g, ""),
-                       style: { color: "var(--green)", fontWeight: 700 } }, VJ.shop.CONTACT.hotline))
+              "Nhân viên sẽ gọi lại theo số bạn vừa nhập để xác nhận đơn.")
           )
         ),
         e("div", { className: "sheet-ft" },

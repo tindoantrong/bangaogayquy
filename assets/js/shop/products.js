@@ -43,11 +43,9 @@
   // Chỉ dùng khi chưa gọi được API. Số thật lấy từ getShopProducts().
   VJ.shop.SHIPPING = { fee: 30000, freeFrom: 500000 };
 
-  VJ.shop.CONTACT = {
-    brand: "GẠO SẠCH",
-    brandSub: "TỪ THIÊN NHIÊN",
-    hotline: "0909 123 456",
-    address: "123 Đường Lúa Vàng, Quận 1, TP.HCM",
-    email: "donhang@gaosach.vn"
-  };
+  /* KHÔNG có VJ.shop.CONTACT. Đơn vị này chưa có thương hiệu / hotline / địa chỉ / email
+     để công bố, nên phần đó đã gỡ khỏi giao diện thay vì hiện dữ liệu giả — số điện thoại
+     giả trên trang bán hàng thật là khách gọi nhầm người.
+     Khi nào có thông tin thật thì khai lại object này rồi gắn vào header + footer trong
+     shop/app.js, phần hỗ trợ trong ui/OrderSuccess.js và ui/ShopError.js. */
 })();

@@ -3,7 +3,6 @@
   var e = React.createElement, Fragment = React.Fragment;
   var useState = React.useState, useEffect = React.useEffect;
   var fmt = VJ.format.fmt;
-  var C = VJ.shop.CONTACT;
 
   var TRUST = [
     ["🌱", "Vì sức khỏe gia đình bạn"],
@@ -69,13 +68,7 @@
       e("header", { className: "hd" },
         e("div", { className: "hd-in" },
           e("div", { className: "hd-logo" },
-            e("div", { className: "hd-mark" }, "🌾"),
-            e("div", null,
-              e("div", { className: "hd-name" }, C.brand),
-              e("div", { className: "hd-sub" }, C.brandSub))
-          ),
-          e("a", { className: "hd-tel", href: "tel:" + C.hotline.replace(/\s/g, "") },
-            "📞", e("span", null, C.hotline)),
+            e("div", { className: "hd-mark" }, "🌾")),
           e("button", { className: "hd-cart", onClick: function () { setView("cart"); }, "aria-label": "Giỏ hàng" },
             "🛒", nItems > 0 ? e("span", { className: "hd-cart-n" }, nItems) : null)
         )
@@ -116,25 +109,9 @@
         )
       ),
 
-      // ── Footer ──
+      // ── Footer ── chỉ còn một dòng: không có cột thương hiệu, liên hệ, chính sách
       e("footer", { className: "ft" },
-        e("div", { className: "ft-in" },
-          e("div", null,
-            e("div", { className: "ft-brand" }, C.brand),
-            e("div", { className: "ft-brand-s" }, C.brandSub),
-            e("p", null, "Gạo Việt cho bữa cơm gia đình. Cam kết đúng giống, đúng chất lượng, không pha trộn.")),
-          e("div", null,
-            e("h4", null, "Liên hệ"),
-            e("a", { href: "tel:" + C.hotline.replace(/\s/g, "") }, "📞 " + C.hotline),
-            e("a", { href: "mailto:" + C.email }, "✉️ " + C.email),
-            e("p", null, "📍 " + C.address)),
-          e("div", null,
-            e("h4", null, "Chính sách"),
-            e("p", null, "Giao hàng toàn quốc"),
-            e("p", null, "Miễn phí giao từ " + fmt(catalog.shipping.freeFrom) + "đ"),
-            e("p", null, "Đổi trả nếu gạo không đúng mô tả"))
-        ),
-        e("div", { className: "ft-note" }, "© 2026 " + C.brand + " " + C.brandSub + " · Đặt hàng online 24/7")
+        e("div", { className: "ft-note" }, "Đặt hàng online 24/7")
       ),
 
       // ── Nút giỏ hàng nổi (mobile) ──

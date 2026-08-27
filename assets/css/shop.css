@@ -32,10 +32,6 @@ input,textarea,select{font-family:inherit;font-size:16px} /* 16px để iPhone k
 .hd-logo{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0}
 .hd-mark{width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--gold);
   display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
-.hd-name{font-weight:700;font-size:15px;letter-spacing:.14em;color:var(--green);line-height:1.15}
-.hd-sub{font-size:10px;letter-spacing:.2em;color:var(--ink-3)}
-.hd-tel{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--green);
-  white-space:nowrap}
 .hd-cart{position:relative;width:44px;height:44px;border-radius:12px;background:var(--green);
   color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0;
   transition:transform .15s}
@@ -116,15 +112,10 @@ input,textarea,select{font-family:inherit;font-size:16px} /* 16px để iPhone k
 .padd:active{transform:scale(.98);background:#0E3A20}
 
 /* ═══ Footer ═══ */
-.ft{background:var(--green);color:rgba(255,255,255,.8);padding:40px 0 calc(32px + var(--sb));margin-top:20px}
-.ft-in{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;
-  grid-template-columns:1.4fr 1fr 1fr;gap:32px}
-.ft h4{color:#fff;font-size:15px;font-weight:700;margin-bottom:12px}
-.ft-brand{font-size:19px;font-weight:800;color:var(--gold);letter-spacing:.12em}
-.ft-brand-s{font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.6);margin-bottom:12px}
-.ft p,.ft a{font-size:14px;color:rgba(255,255,255,.8);text-decoration:none;margin-bottom:7px;display:block}
-.ft-note{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;text-align:center;
-  font-size:12.5px;color:rgba(255,255,255,.55)}
+/* Footer rút còn một dòng. Các rule của cột thương hiệu / liên hệ / chính sách đã gỡ
+   cùng lúc với markup trong shop/app.js — dựng lại cột thì thêm lại ở đây. */
+.ft{background:var(--green);color:rgba(255,255,255,.8);padding:22px 0 calc(22px + var(--sb));margin-top:20px}
+.ft-note{text-align:center;font-size:12.5px;color:rgba(255,255,255,.55)}
 
 /* ═══ Nút giỏ hàng nổi (mobile) ═══ */
 .fab{position:fixed;left:16px;right:16px;bottom:calc(16px + var(--sb));z-index:70;
@@ -198,10 +189,10 @@ input,textarea,select{font-family:inherit;font-size:16px} /* 16px để iPhone k
 .fld-err{font-size:12.5px;color:var(--red);margin-top:5px;font-weight:600}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0} /* honeypot, người thật không thấy */
 
-.pay{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pay button{padding:13px 10px;border:1.5px solid var(--line);border-radius:var(--rs);background:var(--paper);
-  text-align:left;display:flex;gap:10px;align-items:center;transition:all .15s}
-.pay button.on{border-color:var(--green);background:var(--green-soft)}
+/* Một hình thức thanh toán duy nhất (COD) nên đây là dòng thông báo, KHÔNG phải nút bấm.
+   Thêm hình thức khác thì trả lại grid 2 cột + .pay button.on như bản gốc. */
+.pay{padding:13px 10px;border:1.5px solid var(--green);border-radius:var(--rs);
+  background:var(--green-soft);display:flex;gap:10px;align-items:center}
 .pay-ic{font-size:20px}
 .pay-t{font-size:13.5px;font-weight:700;color:var(--ink)}
 .pay-s{font-size:11.5px;color:var(--ink-3)}
@@ -231,11 +222,9 @@ input,textarea,select{font-family:inherit;font-size:16px} /* 16px để iPhone k
 /* ═══ Mobile ═══ */
 @media(max-width:860px){
   .pgrid{grid-template-columns:1fr;gap:18px}
-  .ft-in{grid-template-columns:1fr;gap:24px}
   .trust-in{grid-template-columns:repeat(2,1fr);gap:12px}
   .sec{padding:38px 0}
   .hero{padding:40px 0 44px}
-  .hd-tel span{display:none}
   body.has-cart{padding-bottom:82px}
 }
 @media(min-width:861px){

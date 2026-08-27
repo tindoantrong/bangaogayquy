@@ -19,6 +19,9 @@
   }
 
   function CheckoutForm(props) {
+    /* paymentMethod cố định "cod" — trang này chỉ nhận thanh toán khi nhận hàng, khách
+       không có gì để chọn. Backend vẫn nhận cả "transfer" (80_shop.gs), muốn mở lại thì
+       dựng lại ô chọn ở đây, không phải sửa backend. */
     var fS = useState({ name: "", phone: "", address: "", note: "", paymentMethod: "cod", website: "" });
     var form = fS[0], setForm = fS[1];
     var eS = useState({}), errs = eS[0], setErrs = eS[1];
@@ -76,18 +79,10 @@
           e("div", { className: "fld" },
             e("label", null, "Hình thức thanh toán"),
             e("div", { className: "pay" },
-              [["cod", "💵", "Thanh toán khi nhận", "Trả tiền mặt cho shipper"],
-               ["transfer", "🏦", "Chuyển khoản", "Nhân viên gửi số tài khoản"]].map(function (m) {
-                return e("button", {
-                  key: m[0], className: form.paymentMethod === m[0] ? "on" : "",
-                  onClick: function () { set("paymentMethod", m[0]); }
-                },
-                  e("span", { className: "pay-ic" }, m[1]),
-                  e("span", null,
-                    e("span", { className: "pay-t" }, m[2]),
-                    e("span", { className: "pay-s", style: { display: "block" } }, m[3]))
-                );
-              })
+              e("span", { className: "pay-ic" }, "💵"),
+              e("span", null,
+                e("span", { className: "pay-t" }, "Thanh toán khi nhận hàng"),
+                e("span", { className: "pay-s", style: { display: "block" } }, "Trả tiền mặt cho shipper khi nhận gạo"))
             )
           ),
 
