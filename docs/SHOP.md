@@ -129,8 +129,8 @@ Site tĩnh, không có bước build — Pages phục vụ thẳng file trong re
 
 ```
 Nguồn:  branch main, thư mục / (root)
-Trang bán hàng:  https://tindoantrong.github.io/VJ-POS-modular/
-POS nhân viên:   https://tindoantrong.github.io/VJ-POS-modular/pos.html
+Trang bán hàng:  https://tindoantrong.github.io/bangaogayquy/
+POS nhân viên:   https://tindoantrong.github.io/bangaogayquy/pos.html
 ```
 
 Deploy = `git push origin main`. Pages tự dựng lại sau khoảng 1 phút.
@@ -140,7 +140,7 @@ Ba cạm bẫy đã gặp, đừng đạp lại:
 - **Pages chạy Linux, phân biệt hoa thường.** Máy Windows ở nhà thì không, nên `Products.js`
   viết nhầm thành `products.js` vẫn chạy ở local mà 404 trên Pages. Kiểm trước khi push:
   đối chiếu mọi `src=`/`href=` trong `index.html`, `pos.html` với `git ls-files`.
-- **Site nằm ở thư mục con `/VJ-POS-modular/`.** Mọi đường dẫn phải tương đối
+- **Site nằm ở thư mục con `/bangaogayquy/`.** Mọi đường dẫn phải tương đối
   (`assets/...`), viết `/assets/...` là gãy hết.
 - **`og:image` và `og:url` phải là URL tuyệt đối.** Facebook/Zalo quét trang từ server của
   họ, không giải được đường dẫn tương đối → ảnh xem trước trống.
