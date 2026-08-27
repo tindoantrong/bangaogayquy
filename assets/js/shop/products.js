@@ -16,7 +16,7 @@
             "Giống lúa từng được vinh danh ngon nhất thế giới, hợp bữa cơm gia đình mỗi ngày.",
       img: "assets/img/st25-banner.jpg",
       imgGrains: "assets/img/st25-grains.jpg",
-      highlights: ["Cơm dẻo thơm ngon", "Hạt gạo dài trắng trong", "An toàn vệ sinh", "Không chất bảo quản"],
+      highlights: ["Cơm dẻo thơm ngon", "Hạt gạo dài trắng trong", "An toàn vệ sinh"],
       badge: "Bán chạy nhất",
       variants: [
         { id: "5kg", label: "Túi 5kg", price: 185000 },
@@ -31,7 +31,7 @@
             "Cơm dẻo mềm, thơm nhẹ, giá hợp lý cho bữa cơm cả nhà.",
       img: "assets/img/st500-banner.jpg",
       imgGrains: "assets/img/st500-grains.jpg",
-      highlights: ["Cơm dẻo thơm ngon", "Hạt gạo dài trắng đẹp", "An toàn vệ sinh", "Không chất bảo quản"],
+      highlights: ["Cơm dẻo thơm ngon", "Hạt gạo dài trắng đẹp", "An toàn vệ sinh"],
       badge: "Giá tốt",
       variants: [
         { id: "5kg", label: "Túi 5kg", price: 145000 },
