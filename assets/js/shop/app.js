@@ -93,7 +93,7 @@
       e("section", { className: "sec", id: "san-pham" },
         e("div", { className: "wrap" },
           e("div", { className: "sec-hd" },
-            e("h2", null, "Sản phẩm của chúng tôi"),
+            e("h2", null, "Sản phẩm đang bán"),
             e("p", null, "Hai dòng gạo thơm được ưa chuộng nhất, đóng túi 5kg và 10kg")),
           !catalog.live
             ? e("div", { className: "alert", style: { maxWidth: 620, margin: "0 auto 22px" } },
