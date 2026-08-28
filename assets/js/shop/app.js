@@ -75,7 +75,6 @@
       // ── Hero ──
       e("section", { className: "hero" },
         e("div", { className: "wrap hero-in" },
-          e("div", { className: "hero-kicker" }, "GẠO VIỆT CHÍNH GỐC"),
           e("h1", null, "Gạo sạch ", e("em", null, "từ thiên nhiên"), " cho bữa cơm gia đình"),
           e("p", null, "Chọn từ giống lúa ngon, đóng túi kín giữ trọn hương thơm. Giao tận nhà trong nội thành TP. HCM."),
           e("a", { className: "hero-cta", href: "#san-pham" }, "Xem sản phẩm ↓")
